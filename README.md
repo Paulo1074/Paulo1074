@@ -17,23 +17,6 @@
 
 ## 🧰 Tecnologias que uso
 
-<style>
-  .tech-icon {
-    animation: pulse 2s infinite ease-in-out;
-    transition: transform .3s;
-  }
-
-  .tech-icon:hover {
-    transform: scale(1.2);
-  }
-
-  @keyframes pulse {
-    0% { transform: scale(1); }
-    50% { transform: scale(1.10); }
-    100% { transform: scale(1); }
-  }
-</style>
-
 <div style="display: inline_block"><br>
   <img class="tech-icon" align="center" alt="HTML" height="60" width="70" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg">
   <img class="tech-icon" align="center" alt="CSS" height="60" width="70" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original.svg">
