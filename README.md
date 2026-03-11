@@ -1,6 +1,6 @@
 # 👋 Olá! Eu sou o Paulo Otávio
 
-🎓 Estudante de **Sistemas de Informação** – 4º período  
+🎓 Estudante de **Sistemas de Informação** – 5º período  
 🚀Desenvolvimento e tecnologia  
 
 
