@@ -1,79 +1,54 @@
-# 👋 Olá, eu sou Paulo Otávio!
+# `> Paulo Otávio_`
 
-### Desenvolvendo ideias. Construindo soluções. Evoluindo com tecnologia.
+```bash
+$ whoami
+Paulo Otávio
 
-🎓 Estudante de **Sistemas de Informação — 7º período**  
-💻 Interessado em desenvolvimento de software e aplicações web.  
-🚀 Sempre explorando novas tecnologias e transformando ideias em projetos reais.
+$ education
+Sistemas de Informação | 7º período
 
----
+$ mission
+Transformar ideias em soluções através da tecnologia.
 
-## 👨‍💻 Sobre mim
+$ status
+Sempre aprendendo. Sempre construindo.
+```
 
-Sou estudante de Sistemas de Informação e desenvolvedor apaixonado por tecnologia, inovação e resolução de problemas.
+## `01 — ABOUT_ME`
 
-Gosto de transformar ideias em aplicações funcionais, desenvolver soluções e explorar novas possibilidades através da programação.
+Olá! Sou estudante de Sistemas de Informação e desenvolvedor interessado em criar aplicações, explorar novas tecnologias e desenvolver soluções para problemas reais.
 
-Tenho experiência prática em projetos envolvendo desenvolvimento web, interfaces, APIs, integração com bancos de dados e aplicações com inteligência artificial.
+Gosto de aprender na prática, experimentar ferramentas e transformar conceitos em projetos funcionais.
 
-Acredito que tecnologia vai além de escrever código: é sobre construir soluções que fazem a diferença.
+## `02 — TECH_STACK`
 
-## 🛠️ Tecnologias e ferramentas
+\<div align="left">   \<img height="42" src="[https://skillicons.dev/icons?i=html,css,js,ts,react,nodejs,cs,git,github](https://skillicons.dev/icons?i=html,css,js,ts,react,nodejs,cs,git,github)"/> \</div>
 
-<div align="left">
-  <img height="45" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" alt="HTML5"/>
-  <img height="45" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" alt="CSS3"/>
-  <img height="45" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" alt="JavaScript"/>
-  <img height="45" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" alt="TypeScript"/>
-  <img height="45" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" alt="React"/>
-  <img height="45" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" alt="Node.js"/>
-  <img height="45" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/csharp/csharp-original.svg" alt="C#"/>
-  <img height="45" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" alt="Git"/>
-  <img height="45" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" alt="GitHub"/>
-</div>
+## `03 — SELECTED_PROJECTS`
 
-## 🚀 Projetos em destaque
+```text
+[01] ORBIT          → Social Network
+[02] NEXTA ESTOQUE  → Inventory Management
+[03] EDU IA         → Artificial Intelligence
+[04] ESPAÇO VETIM   → Web Platform
+[05] DOEJÁ          → Donation Platform
+[06] DATAGUARD AI   → Data Science & AI
+```
 
-| Projeto | Descrição |
-|---|---|
-| Orbit | Plataforma de interação social. |
-| NEXTA Estoque | Sistema de gerenciamento de estoque. |
-| EduIA | Aplicação com inteligência artificial. |
-| Espaço Vetim | Plataforma para divulgação de espaço de eventos. |
-| DoeJá | Projeto voltado à doação. |
-| DataGuard AI | Projeto acadêmico de ciência de dados e IA. |
+## `04 — CONNECT`
 
-Conheça outros projetos no meu GitHub!
+\<p align="left">   \<a href="[https://pauloodev.vercel.app/](https://pauloodev.vercel.app/)">     \<img src="[https://img.shields.io/badge/PORTFOLIO-FFFFFF?style=for-the-badge&logo=vercel&logoColor=black](https://img.shields.io/badge/PORTFOLIO-FFFFFF?style=for-the-badge\&logo=vercel\&logoColor=black)"/>   \</a>   \<a href="[https://github.com/Paulo1074](https://github.com/Paulo1074)">     \<img src="[https://img.shields.io/badge/GITHUB-FFFFFF?style=for-the-badge&logo=github&logoColor=black](https://img.shields.io/badge/GITHUB-FFFFFF?style=for-the-badge\&logo=github\&logoColor=black)"/>   \</a>   \<a href="[https://www.linkedin.com/in/paulo-ot%C3%A1vio-52297833b/](https://www.linkedin.com/in/paulo-ot%C3%A1vio-52297833b/)">     \<img src="[https://img.shields.io/badge/LINKEDIN-FFFFFF?style=for-the-badge&logo=linkedin&logoColor=black](https://img.shields.io/badge/LINKEDIN-FFFFFF?style=for-the-badge\&logo=linkedin\&logoColor=black)"/>   \</a> \</p>
 
-## 🌐 Onde me encontrar
+## `05 — GITHUB_STATS`
 
-<div align="left">
-  <a href="https://pauloodev.vercel.app/">
-    <img src="https://img.shields.io/badge/Portfólio-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfólio"/>
-  </a>
-  <a href="https://www.linkedin.com/in/paulo-ot%C3%A1vio-52297833b/">
-    <img src="https://img.shields.io/badge/LinkedIn-000000?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
-  </a>
-  <a href="https://github.com/Paulo1074">
-    <img src="https://img.shields.io/badge/GitHub-000000?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
-  </a>
-</div>
+\<div align="center">   \<img src="[https://github-readme-stats.vercel.app/api?username=Paulo1074&show_icons=true&theme=transparent&hide_border=true](https://github-readme-stats.vercel.app/api?username=Paulo1074\&show_icons=true\&theme=transparent\&hide_border=true)"/>   \<br/>   \<img src="[https://github-readme-stats.vercel.app/api/top-langs/?username=Paulo1074&layout=compact&theme=transparent&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=Paulo1074\&layout=compact\&theme=transparent\&hide_border=true)"/> \</div>
 
-## 📊 GitHub Analytics
+```bash
+$ echo "Building the future, one commit at a time."
+```
 
-<div align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Paulo1074&show_icons=true&theme=transparent&hide_border=true&include_all_commits=true"/>
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Paulo1074&layout=compact&theme=transparent&hide_border=true"/>
-</div>
+\<div align="center">
 
-<div align="center">
-  <img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=Paulo1074&theme=github-compact&hide_border=true" alt="GitHub Activity Graph"/>
-</div>
+`END OF FILE — CONTINUOUSLY EVOLVING`
 
----
-
-<div align="center">
-
-**"A melhor maneira de prever o futuro é construí-lo."**
-
-</div>
+\</div>
