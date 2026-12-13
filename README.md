@@ -1,58 +1,79 @@
-# 👋 Olá! Eu sou o Paulo Otávio
+# 👋 Olá, eu sou Paulo Otávio!
 
-🎓 Estudante de **Sistemas de Informação** – 5º período  
-🚀Desenvolvimento e tecnologia  
+### Desenvolvendo ideias. Construindo soluções. Evoluindo com tecnologia.
 
-
-
-
-<p align="left">
-  <a href="https://www.linkedin.com/in/paulo-ot%C3%A1vio-52297833b/" target="_blank">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linkedin/linkedin-original.svg" alt="LinkedIn" width="30" height="30"/>
-  </a>
-</p>
-
-
-
-
-## 🧰 Tecnologias que uso
-
-<div style="display: inline_block"><br>
-  <img class="tech-icon" align="center" alt="HTML" height="60" width="70" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg">
-  <img class="tech-icon" align="center" alt="CSS" height="60" width="70" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original.svg">
-  <img class="tech-icon" align="center" alt="JavaScript" height="60" width="70" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg">
-  <img class="tech-icon" align="center" alt="CSharp" height="60" width="70" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/csharp/csharp-original.svg">
-  <img class="tech-icon" align="center" alt="Git" height="60" width="70" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/git/git-original.svg">
-  <img class="tech-icon" align="center" alt="Node.js" height="60" width="70" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original.svg">
-  <img class="tech-icon" align="center" alt="React" height="60" width="70" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original.svg">
-</div>
-
-
-
-
-<br>
-
-## 🌐 Meu portfólio
-
-🔗 Acesse o Portifólio: [pauloodev.vercel.app](https://pauloodev.vercel.app/)
+🎓 Estudante de **Sistemas de Informação — 7º período**  
+💻 Interessado em desenvolvimento de software e aplicações web.  
+🚀 Sempre explorando novas tecnologias e transformando ideias em projetos reais.
 
 ---
 
-## 📊 GitHub Stats
+## 👨‍💻 Sobre mim
 
-![Paulo's GitHub Stats](https://github-readme-stats.vercel.app/api?username=Paulo1074&show_icons=true&theme=dark)
+Sou estudante de Sistemas de Informação e desenvolvedor apaixonado por tecnologia, inovação e resolução de problemas.
+
+Gosto de transformar ideias em aplicações funcionais, desenvolver soluções e explorar novas possibilidades através da programação.
+
+Tenho experiência prática em projetos envolvendo desenvolvimento web, interfaces, APIs, integração com bancos de dados e aplicações com inteligência artificial.
+
+Acredito que tecnologia vai além de escrever código: é sobre construir soluções que fazem a diferença.
+
+## 🛠️ Tecnologias e ferramentas
+
+<div align="left">
+  <img height="45" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" alt="HTML5"/>
+  <img height="45" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" alt="CSS3"/>
+  <img height="45" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" alt="JavaScript"/>
+  <img height="45" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" alt="TypeScript"/>
+  <img height="45" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" alt="React"/>
+  <img height="45" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" alt="Node.js"/>
+  <img height="45" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/csharp/csharp-original.svg" alt="C#"/>
+  <img height="45" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" alt="Git"/>
+  <img height="45" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" alt="GitHub"/>
+</div>
+
+## 🚀 Projetos em destaque
+
+| Projeto | Descrição |
+|---|---|
+| Orbit | Plataforma de interação social. |
+| NEXTA Estoque | Sistema de gerenciamento de estoque. |
+| EduIA | Aplicação com inteligência artificial. |
+| Espaço Vetim | Plataforma para divulgação de espaço de eventos. |
+| DoeJá | Projeto voltado à doação. |
+| DataGuard AI | Projeto acadêmico de ciência de dados e IA. |
+
+Conheça outros projetos no meu GitHub!
+
+## 🌐 Onde me encontrar
+
+<div align="left">
+  <a href="https://pauloodev.vercel.app/">
+    <img src="https://img.shields.io/badge/Portfólio-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfólio"/>
+  </a>
+  <a href="https://www.linkedin.com/in/paulo-ot%C3%A1vio-52297833b/">
+    <img src="https://img.shields.io/badge/LinkedIn-000000?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+  </a>
+  <a href="https://github.com/Paulo1074">
+    <img src="https://img.shields.io/badge/GitHub-000000?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
+  </a>
+</div>
+
+## 📊 GitHub Analytics
 
 <div align="center">
-  
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/zec4o/zec4o/output/github-contribution-grid-snake-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/zec4o/zec4o/output/github-contribution-grid-snake.svg">
-  <img alt="github contribution grid snake animation" src="https://raw.githubusercontent.com/zec4o/zec4o/output/github-contribution-grid-snake.svg">
-</picture>
-  
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Paulo1074&show_icons=true&theme=transparent&hide_border=true&include_all_commits=true"/>
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Paulo1074&layout=compact&theme=transparent&hide_border=true"/>
 </div>
----
+
+<div align="center">
+  <img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=Paulo1074&theme=github-compact&hide_border=true" alt="GitHub Activity Graph"/>
+</div>
+
 ---
 
-###
+<div align="center">
 
+**"A melhor maneira de prever o futuro é construí-lo."**
+
+</div>
