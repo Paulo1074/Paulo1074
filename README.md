@@ -32,48 +32,110 @@ Acredito que tecnologia vai além de escrever código: é sobre construir soluç
   <img height="45" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" alt="GitHub"/>
 </div>
 
-## 🚀 Projetos em destaque
+### 🚀 Projetos em destaque
 
-| Projeto | Descrição |
-|---|---|
-| Orbit | Plataforma de interação social. |
-| NEXTA Estoque | Sistema de gerenciamento de estoque. |
-| EduIA | Aplicação com inteligência artificial. |
-| Espaço Vetim | Plataforma para divulgação de espaço de eventos. |
-| DoeJá | Projeto voltado à doação. |
-| DataGuard AI | Projeto acadêmico de ciência de dados e IA. |
+\<div align="center">
 
-Conheça outros projetos no meu GitHub!
+\<table>
+\<tr>
+\<td width="50%" valign="top">
 
-## 🌐 Onde me encontrar
+### 🏛️ Espaço Vetim
 
-<div align="left">
-  <a href="https://pauloodev.vercel.app/">
-    <img src="https://img.shields.io/badge/Portfólio-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfólio"/>
-  </a>
-  <a href="https://www.linkedin.com/in/paulo-ot%C3%A1vio-52297833b/">
-    <img src="https://img.shields.io/badge/LinkedIn-000000?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
-  </a>
-  <a href="https://github.com/Paulo1074">
-    <img src="https://img.shields.io/badge/GitHub-000000?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
-  </a>
-</div>
+Plataforma para divulgação e apresentação de um espaço de eventos, com informações, galeria e funcionalidades de consulta.
 
-## 📊 GitHub Analytics
+**Tecnologias:**
 
-<div align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Paulo1074&show_icons=true&theme=transparent&hide_border=true&include_all_commits=true"/>
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Paulo1074&layout=compact&theme=transparent&hide_border=true"/>
-</div>
+`React` `JavaScript` `CSS`
 
-<div align="center">
-  <img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=Paulo1074&theme=github-compact&hide_border=true" alt="GitHub Activity Graph"/>
-</div>
+[🌐 Acessar projeto](https://vetim.vercel.app) · [💻 GitHub](https://github.com/Paulo1074/Vetim)
 
----
+\</td> \<td width="50%" valign="top">
 
-<div align="center">
+### 🛒 NEXTA Estoque
 
-**"A melhor maneira de prever o futuro é construí-lo."**
+Sistema de gerenciamento de estoque, com controle de produtos, movimentações e relatórios.
 
-</div>
+**Tecnologias:**
+
+`React` `Node.js` `Tailwind CSS` `Socket.IO`
+
+[💻 GitHub](https://github.com/Paulo1074/NEXTA-ESTOQUE)
+
+\</td> \</tr> \<tr> \<td width="50%" valign="top">
+
+### 🌌 Orbit
+
+Projeto de rede social com proposta de integrar experiências inspiradas em Instagram, X e TikTok.
+
+**Tecnologias:**
+
+`React` `TypeScript` `Node.js`
+
+[💻 GitHub](https://github.com/Paulo1074)
+
+\</td> \<td width="50%" valign="top">
+
+### 🤖 EduIA
+
+Aplicação de inteligência artificial para interação e respostas utilizando integração com modelos de linguagem.
+
+**Tecnologias:**
+
+`Node.js` `Groq API` `React`
+
+\</td> \</tr> \<tr> \<td width="50%" valign="top">
+
+### ❤️ DoeJá
+
+Plataforma voltada à conexão entre pessoas e iniciativas de doação.
+
+**Tecnologias:**
+
+`Node.js` `Express` `MongoDB` `QR Code`
+
+[💻 GitHub](https://github.com/Paulo1074)
+
+\</td> \<td width="50%" valign="top">
+
+### 📊 DataGuard AI
+
+Projeto acadêmico envolvendo ciência de dados, análise de informações e inteligência artificial.
+
+**Tecnologias:**
+
+`Python` `Power BI` `Machine Learning`
+
+\</td> \</tr> \<tr> \<td width="50%" valign="top">
+
+### 🐄 Canastra Agroshop
+
+Projeto de plataforma digital para agronegócio, com catálogo de produtos e experiência de compra.
+
+**Tecnologias:**
+
+`HTML` `CSS` `JavaScript`
+
+\</td> \<td width="50%" valign="top">
+
+### 📐 MB Topografia
+
+Projeto de desenvolvimento de presença digital para empresa de topografia.
+
+**Tecnologias:**
+
+`HTML` `CSS` `JavaScript`
+
+\</td> \</tr> \<tr> \<td colspan="2" align="center">
+
+### 🛍️ PauloDev Store
+
+Projeto de loja virtual e experiência de comércio eletrônico.
+
+**Tecnologias:** `Web Development`
+
+\</td>
+\</tr>
+\</table>
+
+\</div>
