@@ -1,54 +1,48 @@
-# `> Paulo Otávio_`
+# Paulo Otávio
 
-```bash
-$ whoami
-Paulo Otávio
+**Estudante de Sistemas de Informação | Desenvolvedor de Software**
 
-$ education
-Sistemas de Informação | 7º período
+Estudante do 7º período de Sistemas de Informação, interessado em desenvolvimento de software, aplicações web e soluções tecnológicas.
 
-$ mission
-Transformar ideias em soluções através da tecnologia.
+Gosto de aprender, construir projetos e transformar problemas em soluções funcionais.
 
-$ status
-Sempre aprendendo. Sempre construindo.
-```
+---
 
-## `01 — ABOUT_ME`
+### Sobre
 
-Olá! Sou estudante de Sistemas de Informação e desenvolvedor interessado em criar aplicações, explorar novas tecnologias e desenvolver soluções para problemas reais.
+- 🎓 Sistemas de Informação — 7º período.
+- 💻 Desenvolvimento de aplicações web.
+- 🚀 Desenvolvimento de projetos pessoais e acadêmicos.
+- 🤖 Interesse em Inteligência Artificial e novas tecnologias.
+- 📚 Aprendizado contínuo e evolução profissional.
 
-Gosto de aprender na prática, experimentar ferramentas e transformar conceitos em projetos funcionais.
+### Tecnologias
 
-## `02 — TECH_STACK`
+\<p>   \<img src="[https://skillicons.dev/icons?i=html,css,js,ts,react,nodejs,cs,git,github](https://skillicons.dev/icons?i=html,css,js,ts,react,nodejs,cs,git,github)"/> \</p>
 
-\<div align="left">   \<img height="42" src="[https://skillicons.dev/icons?i=html,css,js,ts,react,nodejs,cs,git,github](https://skillicons.dev/icons?i=html,css,js,ts,react,nodejs,cs,git,github)"/> \</div>
+### Projetos
 
-## `03 — SELECTED_PROJECTS`
+| Projeto       | Área                    |
+| ------------- | ----------------------- |
+| Orbit         | Rede social             |
+| NEXTA Estoque | Gestão de estoque       |
+| EduIA         | Inteligência Artificial |
+| Espaço Vetim  | Desenvolvimento web     |
+| DoeJá         | Plataforma de doações   |
+| DataGuard AI  | Ciência de Dados e IA   |
 
-```text
-[01] ORBIT          → Social Network
-[02] NEXTA ESTOQUE  → Inventory Management
-[03] EDU IA         → Artificial Intelligence
-[04] ESPAÇO VETIM   → Web Platform
-[05] DOEJÁ          → Donation Platform
-[06] DATAGUARD AI   → Data Science & AI
-```
+### Contato
 
-## `04 — CONNECT`
+- **Portfólio:** [https://pauloodev.vercel.app/](https://pauloodev.vercel.app/)
+- **GitHub:** [https://github.com/Paulo1074](https://github.com/Paulo1074)
+- **LinkedIn:** [https://www.linkedin.com/in/paulo-ot%C3%A1vio-52297833b/](https://www.linkedin.com/in/paulo-ot%C3%A1vio-52297833b/)
 
-\<p align="left">   \<a href="[https://pauloodev.vercel.app/](https://pauloodev.vercel.app/)">     \<img src="[https://img.shields.io/badge/PORTFOLIO-FFFFFF?style=for-the-badge&logo=vercel&logoColor=black](https://img.shields.io/badge/PORTFOLIO-FFFFFF?style=for-the-badge\&logo=vercel\&logoColor=black)"/>   \</a>   \<a href="[https://github.com/Paulo1074](https://github.com/Paulo1074)">     \<img src="[https://img.shields.io/badge/GITHUB-FFFFFF?style=for-the-badge&logo=github&logoColor=black](https://img.shields.io/badge/GITHUB-FFFFFF?style=for-the-badge\&logo=github\&logoColor=black)"/>   \</a>   \<a href="[https://www.linkedin.com/in/paulo-ot%C3%A1vio-52297833b/](https://www.linkedin.com/in/paulo-ot%C3%A1vio-52297833b/)">     \<img src="[https://img.shields.io/badge/LINKEDIN-FFFFFF?style=for-the-badge&logo=linkedin&logoColor=black](https://img.shields.io/badge/LINKEDIN-FFFFFF?style=for-the-badge\&logo=linkedin\&logoColor=black)"/>   \</a> \</p>
+### GitHub
 
-## `05 — GITHUB_STATS`
-
-\<div align="center">   \<img src="[https://github-readme-stats.vercel.app/api?username=Paulo1074&show_icons=true&theme=transparent&hide_border=true](https://github-readme-stats.vercel.app/api?username=Paulo1074\&show_icons=true\&theme=transparent\&hide_border=true)"/>   \<br/>   \<img src="[https://github-readme-stats.vercel.app/api/top-langs/?username=Paulo1074&layout=compact&theme=transparent&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=Paulo1074\&layout=compact\&theme=transparent\&hide_border=true)"/> \</div>
-
-```bash
-$ echo "Building the future, one commit at a time."
-```
+\<div align="center">   \<img height="160" src="[https://github-readme-stats.vercel.app/api?username=Paulo1074&show_icons=true&theme=transparent&hide_border=true](https://github-readme-stats.vercel.app/api?username=Paulo1074\&show_icons=true\&theme=transparent\&hide_border=true)"/>   \<img height="160" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=Paulo1074&layout=compact&theme=transparent&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=Paulo1074\&layout=compact\&theme=transparent\&hide_border=true)"/> \</div>
 
 \<div align="center">
 
-`END OF FILE — CONTINUOUSLY EVOLVING`
+*"Sempre construindo, aprendendo e evoluindo."*
 
 \</div>
